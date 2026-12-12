@@ -24,5 +24,9 @@ export const brand = {
   // backdrops, and a slate grey for secondary text.
   navy: "#06132A",
   slate: "#5B6B80",
+  // Added 2026-12-12 (Daniel): gold from the FinHub design system. Accent on
+  // navy only (rings, borders, icons, badges): 7.4:1 on background, 2.2:1 on
+  // white, so never text on a white card, and never beside the amber accent.
+  gold: "#D4A847",
   font: '"Be Vietnam Pro", "Segoe UI", sans-serif',
 } as const;
