@@ -23,7 +23,7 @@ export const VideoGrid: React.FC<{ clips: { src: string; title?: string }[]; gap
         <div key={`${c.src}${i}`} style={{ position: "relative", borderRadius: 16, overflow: "hidden" }}>
           <OffthreadVideo src={c.src} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
           {c.title ? (
-            <div style={{ position: "absolute", left: 12, bottom: 12, background: "rgba(11,31,61,0.85)", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 28, padding: "6px 14px", borderRadius: 8 }}>
+            <div style={{ position: "absolute", left: 12, bottom: 12, background: "rgba(0,58,99,0.85)", color: "#fff", fontFamily: FONT, fontWeight: 700, fontSize: 28, padding: "6px 14px", borderRadius: 8 }}>
               {c.title}
             </div>
           ) : null}

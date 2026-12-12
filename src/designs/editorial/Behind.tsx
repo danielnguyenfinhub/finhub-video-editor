@@ -83,7 +83,7 @@ const FigurePanel: React.FC<{
             top: MASTHEAD_BOTTOM,
             bottom: 0,
             width: COLUMN_WIDTH,
-            background: "rgba(11,31,61,0.94)",
+            background: "rgba(0,58,99,0.94)",
           }}
         />
       ) : null}
@@ -97,7 +97,7 @@ const FigurePanel: React.FC<{
           width: FIGURE_BAND_WIDTH,
           padding: `${FIGURE_PAD_Y}px ${FIGURE_PAD_X}px`,
           borderRadius: 12,
-          background: "rgba(11,31,61,0.94)",
+          background: "rgba(0,58,99,0.94)",
           transform: `translateX(${interpolate(inP, [0, 1], [-FIGURE_BAND_WIDTH - 40, 0])}px)`,
         }}
       >

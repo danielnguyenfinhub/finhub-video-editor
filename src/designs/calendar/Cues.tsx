@@ -78,7 +78,7 @@ const ComparePage: React.FC<{
           top: CMP.top + CMP.head,
           height: CMP.bottom - CMP.top - CMP.head,
           perspective: 1400,
-          boxShadow: "0 26px 50px rgba(11,31,61,0.22)",
+          boxShadow: "0 26px 50px rgba(0,58,99,0.22)",
           borderRadius: "0 0 14px 14px",
         }}
       >

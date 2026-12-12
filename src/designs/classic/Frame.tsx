@@ -60,7 +60,7 @@ export const Cover: React.FC<{
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, transparent 45%, rgba(11,31,61,0.78) 60%, rgba(11,31,61,0.97) 82%)",
+            "linear-gradient(180deg, transparent 45%, rgba(0,58,99,0.78) 60%, rgba(0,58,99,0.97) 82%)",
         }}
       />
       <div
@@ -159,7 +159,7 @@ export const HookTitle: React.FC<{ hook: NonNullable<EditJson["hook"]> }> = ({
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, rgba(11,31,61,0.92) 0%, rgba(11,31,61,0.55) 30%, transparent 48%)",
+            "linear-gradient(180deg, rgba(0,58,99,0.92) 0%, rgba(0,58,99,0.55) 30%, transparent 48%)",
         }}
       />
       <div

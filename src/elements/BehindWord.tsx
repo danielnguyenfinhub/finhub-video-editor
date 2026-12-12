@@ -91,7 +91,7 @@ const Word: React.FC<{ text: string }> = ({ text }) => {
           whiteSpace: "nowrap",
           opacity: pop * (1 - out),
           transform: `scale(${interpolate(pop, [0, 1], [1.25, 1])})`,
-          textShadow: "0 10px 40px rgba(11,31,61,0.55)",
+          textShadow: "0 10px 40px rgba(0,58,99,0.55)",
         }}
       >
         {text}

@@ -114,7 +114,7 @@ export const BrandBackdrop: React.FC = () => (
   <AbsoluteFill
     style={{
       background:
-        "radial-gradient(ellipse 70% 45% at 50% 32%, rgba(79, 163, 224, 0.45), transparent 70%), linear-gradient(170deg, #0B1F3D 0%, #0B2F5E 55%, #0064A8 100%)",
+        "radial-gradient(ellipse 70% 45% at 50% 32%, rgba(79, 163, 224, 0.45), transparent 70%), linear-gradient(170deg, #003A63 0%, #0B2F5E 55%, #0064A9 100%)",
     }}
   />
 );

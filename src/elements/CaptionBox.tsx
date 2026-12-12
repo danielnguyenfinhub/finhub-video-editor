@@ -41,7 +41,7 @@ export const CaptionBox: React.FC<{
           width,
           padding: "24px 36px",
           borderRadius: 24,
-          backgroundColor: "rgba(11, 31, 61, 0.92)",
+          backgroundColor: "rgba(0, 58, 99, 0.92)",
           boxShadow: "0 20px 50px rgba(0, 0, 0, 0.5)",
           textAlign: "center",
           fontFamily: FONT,

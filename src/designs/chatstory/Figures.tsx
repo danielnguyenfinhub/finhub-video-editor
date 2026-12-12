@@ -70,7 +70,7 @@ const FigureCard: React.FC<{ f: Figure }> = ({ f }) => {
             fontWeight: 900,
           }).fontSize,
         ),
-        color: "#0B1F3D",
+        color: "#003A63",
         whiteSpace: "nowrap",
       }}
     >

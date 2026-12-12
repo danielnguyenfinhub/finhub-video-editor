@@ -70,7 +70,7 @@ const AutoCard: React.FC<{ big: string; label: string }> = ({ big, label }) => {
         padding: "12px 28px 16px",
         borderRadius: 26,
         background:
-          "linear-gradient(135deg, rgba(0,100,168,0.95), rgba(11,31,61,0.95))",
+          "linear-gradient(135deg, rgba(0,100,168,0.95), rgba(0,58,99,0.95))",
         border: `3px solid ${brand.accent}`,
         boxShadow: "0 18px 44px rgba(0,0,0,0.45)",
         fontFamily: FONT,

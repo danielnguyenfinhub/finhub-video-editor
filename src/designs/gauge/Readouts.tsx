@@ -69,7 +69,7 @@ export const Readout: React.FC<{ r: ReadoutData; o: number }> = ({ r, o }) => {
         height: READOUT.height,
         boxSizing: "border-box",
         borderRadius: 16,
-        background: `linear-gradient(180deg, ${brand.navy}, rgba(11,31,61,0.96))`,
+        background: `linear-gradient(180deg, ${brand.navy}, rgba(0,58,99,0.96))`,
         border: `2px solid rgba(255,255,255,0.18)`,
         boxShadow: `inset 0 4px 14px rgba(0,0,0,0.7), 0 0 30px rgba(0,100,168,0.35)`,
         display: "flex",

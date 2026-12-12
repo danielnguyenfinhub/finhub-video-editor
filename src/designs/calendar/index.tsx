@@ -88,7 +88,7 @@ const Cover: React.FC<CoverProps> = ({ title, subtitle, keywords }) => {
           padding: "14px 24px",
           borderRadius: 20,
           background: PAPER,
-          boxShadow: "0 10px 30px rgba(11,31,61,0.18)",
+          boxShadow: "0 10px 30px rgba(0,58,99,0.18)",
         }}
       >
         <Img src={LOGO} style={{ height: LOGO_HEIGHT, display: "block" }} />
@@ -188,7 +188,7 @@ const Page: React.FC<{ page: TikTokPage; keywords: string[] }> = ({
           background: PAPER,
           borderLeft: `10px solid ${NAVY}`,
           borderRadius: 10,
-          boxShadow: "0 12px 30px rgba(11,31,61,0.2)",
+          boxShadow: "0 12px 30px rgba(0,58,99,0.2)",
           opacity: inP,
           transform: `translateY(${interpolate(inP, [0, 1], [12, 0])}px)`,
         }}

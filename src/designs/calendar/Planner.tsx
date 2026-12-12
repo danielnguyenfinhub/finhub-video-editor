@@ -95,7 +95,7 @@ export const WeekPlanner: React.FC<{ cue: CueOf<"trend"> }> = ({ cue }) => {
           top: bodyTop,
           height: WEEK.bottom - bodyTop,
           perspective: 1600,
-          boxShadow: "0 30px 60px rgba(11,31,61,0.22)",
+          boxShadow: "0 30px 60px rgba(0,58,99,0.22)",
           borderRadius: "0 0 14px 14px",
         }}
       >
@@ -109,7 +109,7 @@ export const WeekPlanner: React.FC<{ cue: CueOf<"trend"> }> = ({ cue }) => {
                 width: colW,
                 top: 0,
                 bottom: 0,
-                borderLeft: i ? "2px solid rgba(11,31,61,0.10)" : undefined,
+                borderLeft: i ? "2px solid rgba(0,58,99,0.10)" : undefined,
               }}
             >
               <div

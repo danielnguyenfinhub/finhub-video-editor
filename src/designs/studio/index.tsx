@@ -178,7 +178,7 @@ const Talk: React.FC<TalkProps> = ({
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, transparent 60%, rgba(11,31,61,0.75) 100%)",
+            "linear-gradient(180deg, transparent 60%, rgba(0,58,99,0.75) 100%)",
         }}
       />
     </AbsoluteFill>

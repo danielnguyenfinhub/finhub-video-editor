@@ -270,7 +270,7 @@ const Hook: React.FC<{ big: string; sub?: string }> = ({ big, sub }) => {
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, rgba(11,31,61,0.92) 0%, rgba(11,31,61,0.55) 30%, transparent 48%)",
+            "linear-gradient(180deg, rgba(0,58,99,0.92) 0%, rgba(0,58,99,0.55) 30%, transparent 48%)",
         }}
       />
       <div

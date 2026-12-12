@@ -9,7 +9,7 @@ const tag = (side: "left" | "right"): React.CSSProperties => ({
   position: "absolute",
   top: 60,
   [side]: 40,
-  background: "rgba(11,31,61,0.8)",
+  background: "rgba(0,58,99,0.8)",
   color: "#fff",
   fontFamily: FONT,
   fontWeight: 800,

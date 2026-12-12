@@ -7,7 +7,7 @@ import { Particles } from "../../elements/Particles";
 
 const GRID = 22;
 
-// A light-blue tint of brand.primary (#0064A8), allowed by the golden rules
+// A light-blue tint of brand.primary (#0064A9), allowed by the golden rules
 // as a tint of a brand colour.
 export const LIGHT_BLUE = "#7FC4FF";
 

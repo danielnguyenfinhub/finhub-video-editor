@@ -11,9 +11,9 @@ export const CREAM_DEEP = "#F1E6CF"; // theme-exempt: cream backdrop, deeper gol
 export const GOLD_SOFT = "rgba(201,168,76,0.18)"; // theme-exempt: brand gold tint for fills
 export const INK = brand.textOnCard;
 export const MUTED = brand.slate;
-export const BORDER = "rgba(11,31,61,0.10)";
-export const SHADOW = "0 18px 44px rgba(11,31,61,0.13)";
-export const CAPTION_BG = "rgba(11,31,61,0.82)";
+export const BORDER = "rgba(0,58,99,0.10)";
+export const SHADOW = "0 18px 44px rgba(0,58,99,0.13)";
+export const CAPTION_BG = "rgba(0,58,99,0.82)";
 
 // Layout (1080 x 1920). The logo tile (LogoMark) owns SAFE's top-right
 // corner down to ~y 570, so stage cards start under it; the hook (before the

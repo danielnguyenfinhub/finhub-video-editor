@@ -431,7 +431,7 @@ export const TerminalScene: React.FC<Props<"points">> = ({ cue, rel, box }) => {
         ...box,
         borderRadius: 28,
         background: NAVY,
-        boxShadow: "0 24px 60px rgba(11,31,61,0.3)",
+        boxShadow: "0 24px 60px rgba(0,58,99,0.3)",
         fontFamily: FONT,
         overflow: "hidden",
         ...rise(p, 40),

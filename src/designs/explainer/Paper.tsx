@@ -59,7 +59,7 @@ export const Sticky: React.FC<{
     style={{
       background: NOTE,
       padding: "34px 44px",
-      boxShadow: "0 18px 40px rgba(11,31,61,0.28)",
+      boxShadow: "0 18px 40px rgba(0,58,99,0.28)",
       transform: `rotate(${rotate}deg)`,
       ...style,
     }}

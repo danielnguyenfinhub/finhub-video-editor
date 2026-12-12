@@ -51,7 +51,7 @@ export const Polaroid: React.FC<{
         padding: "18px 18px 26px",
         background: "#fff",
         borderRadius: 10,
-        boxShadow: "0 20px 44px rgba(11,31,61,0.3)",
+        boxShadow: "0 20px 44px rgba(0,58,99,0.3)",
         fontFamily: FONT,
         transformOrigin: "50% 0%",
         transform: `rotate(${interpolate(inP, [0, 1], [rotate * 5, rotate])}deg) scale(${interpolate(inP, [0, 1], [0.6, 1])}) translateY(${-outP * 70}px)`,
@@ -67,7 +67,7 @@ export const Polaroid: React.FC<{
             textAlign: "center",
             fontSize: captionSize,
             fontWeight: 800,
-            color: "#0B1F3D",
+            color: "#003A63",
             lineHeight: 1.2,
           }}
         >

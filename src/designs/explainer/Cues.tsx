@@ -62,7 +62,7 @@ const IndexCard: React.FC<{
           background:
             "repeating-linear-gradient(#fff 0 58px, #d6e6f5 58px 60px)",
           padding: "30px 40px 36px",
-          boxShadow: "0 22px 48px rgba(11,31,61,0.3)",
+          boxShadow: "0 22px 48px rgba(0,58,99,0.3)",
           fontFamily: FONT,
           color: INK,
           opacity: Math.min(1, p) * (1 - exit),
@@ -239,7 +239,7 @@ const Compare: React.FC<{ cue: CueOf<"compare">; rel: Rel }> = ({
                   width: 370,
                   background: ci === 0 ? NOTE : "#CFE4F7",
                   padding: "26px 30px",
-                  boxShadow: "0 16px 36px rgba(11,31,61,0.28)",
+                  boxShadow: "0 16px 36px rgba(0,58,99,0.28)",
                   opacity: Math.min(1, p),
                   transform: `translateY(${interpolate(p, [0, 1], [-80, 0])}px) rotate(${ci === 0 ? -2.5 : 2}deg)`,
                 }}
@@ -292,7 +292,7 @@ const Compare: React.FC<{ cue: CueOf<"compare">; rel: Rel }> = ({
             maxWidth: 900,
             background: "#fff",
             padding: "14px 30px",
-            boxShadow: "0 10px 26px rgba(11,31,61,0.22)",
+            boxShadow: "0 10px 26px rgba(0,58,99,0.22)",
             textAlign: "center",
             fontSize: 48,
             fontWeight: 800,
@@ -680,7 +680,7 @@ const Trend: React.FC<{ cue: CueOf<"trend"> }> = ({ cue }) => {
             width: 150,
             height: 44,
             background: "rgba(255,255,255,0.55)",
-            boxShadow: "0 2px 6px rgba(11,31,61,0.15)",
+            boxShadow: "0 2px 6px rgba(0,58,99,0.15)",
             transform: "rotate(4deg)",
           }}
         />

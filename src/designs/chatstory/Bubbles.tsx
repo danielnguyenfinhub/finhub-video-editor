@@ -55,7 +55,7 @@ export const Bubble: React.FC<{
         color: mine ? "#fff" : GREY_TEXT,
         opacity: p,
         transform: `translateY(${interpolate(p, [0, 1], [30, 0])}px) scale(${interpolate(p, [0, 1], [0.85, 1])})`,
-        boxShadow: "0 10px 26px rgba(11,31,61,0.14)",
+        boxShadow: "0 10px 26px rgba(0,58,99,0.14)",
         ...style,
       }}
     >
@@ -250,7 +250,7 @@ export const ChapterBubble: React.FC<{
         lineHeight: 1.15,
         color: "#fff",
         background: brand.primary,
-        boxShadow: "0 14px 34px rgba(11,31,61,0.3)",
+        boxShadow: "0 14px 34px rgba(0,58,99,0.3)",
         opacity: (1 - outP) * interpolate(inP, [0, 1], [0, 1]),
         transform: `translateX(${interpolate(inP, [0, 1], [900, 0])}px)`,
       }}

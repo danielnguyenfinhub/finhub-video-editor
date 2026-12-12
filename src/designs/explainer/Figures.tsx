@@ -61,7 +61,7 @@ const LenderNote: React.FC<{ lender: Lender; right: number }> = ({
         height={LENDER_HEIGHT}
         style={{
           borderRadius: 4,
-          boxShadow: "0 10px 26px rgba(11,31,61,0.22)",
+          boxShadow: "0 10px 26px rgba(0,58,99,0.22)",
           opacity: 1 - outP,
           transform: `translateY(${interpolate(inP, [0, 1], [-80, 0])}px) rotate(${interpolate(inP, [0, 1], [-8, 2])}deg)`,
         }}

@@ -103,7 +103,7 @@ const ChatCaptionPage: React.FC<{ page: TikTokPage; keywords: string[] }> = ({
           height: box.boundingBox.height,
           transform: `scale(${popScale}) translateY(${interpolate(p, [0, 1], [24, 0])}px)`,
           opacity: p,
-          filter: "drop-shadow(0 10px 24px rgba(11, 31, 61, 0.3))",
+          filter: "drop-shadow(0 10px 24px rgba(0, 58, 99, 0.3))",
         }}
       >
         <svg

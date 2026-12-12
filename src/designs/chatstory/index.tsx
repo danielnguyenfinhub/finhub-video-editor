@@ -181,7 +181,7 @@ const Behind: React.FC<OverlayProps> = (props) => {
                 height: band.big.bottom + 14 - SAFE.top,
                 borderRadius: 40,
                 background: brand.primary,
-                boxShadow: "0 10px 26px rgba(11,31,61,0.14)",
+                boxShadow: "0 10px 26px rgba(0,58,99,0.14)",
               }}
             />
           </HookBand>

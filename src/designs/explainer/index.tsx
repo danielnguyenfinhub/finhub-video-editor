@@ -48,7 +48,7 @@ const Tape: React.FC<{ left: number; top: number; rotate: number }> = ({
       height: 54,
       background: "rgba(255,224,138,0.8)",
       transform: `rotate(${rotate}deg)`,
-      boxShadow: "0 4px 10px rgba(11,31,61,0.15)",
+      boxShadow: "0 4px 10px rgba(0,58,99,0.15)",
     }}
   />
 );
@@ -86,7 +86,7 @@ const Talk: React.FC<TalkProps> = ({
           width: CARD.width,
           height: CARD.height,
           border: `${CARD.border}px solid #fff`,
-          boxShadow: "0 24px 50px rgba(11,31,61,0.3)",
+          boxShadow: "0 24px 50px rgba(0,58,99,0.3)",
           transform: "rotate(-1deg)",
           overflow: "hidden",
           backgroundColor: "#000",
@@ -373,7 +373,7 @@ const Outro: React.FC<{ question: string }> = ({ question }) => {
           padding: "36px 48px",
           transform: `rotate(1.5deg) translateY(${interpolate(c, [0, 1], [60, 0])}px)`,
           opacity: c,
-          boxShadow: "0 18px 40px rgba(11,31,61,0.25)",
+          boxShadow: "0 18px 40px rgba(0,58,99,0.25)",
           fontSize: 44,
           lineHeight: 1.6,
         }}

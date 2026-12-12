@@ -80,7 +80,7 @@ const CardFrame: React.FC<{ drop: number; children: React.ReactNode }> = ({
       borderRadius: 46,
       overflow: "hidden",
       transform: `translateY(${drop}px)`,
-      boxShadow: "0 30px 70px rgba(11,31,61,0.28)",
+      boxShadow: "0 30px 70px rgba(0,58,99,0.28)",
       border: "4px solid #ffffff",
       background: brand.background,
     }}
@@ -196,7 +196,7 @@ export const Cover: React.FC<CoverProps> = ({
           padding: "14px 22px",
           borderRadius: 22,
           background: "#ffffff",
-          boxShadow: "0 8px 24px rgba(11,31,61,0.15)",
+          boxShadow: "0 8px 24px rgba(0,58,99,0.15)",
         }}
       >
         <Img src={LOGO} style={{ height: LOGO_HEIGHT, display: "block" }} />

@@ -67,7 +67,7 @@ const Talk: React.FC<TalkProps> = ({ seg, src, look, foreground, behind }) => {
   const punch = spring({ frame, fps, config: { damping: 16, stiffness: 200 } });
   const scale = interpolate(punch, [0, 1], [0.6, 0.62]);
   return (
-    <AbsoluteFill style={{ backgroundColor: "#0B1F3D" }}>
+    <AbsoluteFill style={{ backgroundColor: "#003A63" }}>
       <Backdrop />
       {behind}
       <PacedVideo
