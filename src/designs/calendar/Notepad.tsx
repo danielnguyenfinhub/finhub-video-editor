@@ -63,7 +63,7 @@ export const Notepad: React.FC<{ cue: CueOf<"points">; rel: Rel }> = ({
         backgroundPositionY: 28 + titleSize * 1.6,
         borderTop: `18px solid ${GOLD}`,
         borderRadius: "6px 6px 16px 16px",
-        boxShadow: "0 30px 60px rgba(11,31,61,0.3)",
+        boxShadow: "0 30px 60px rgba(0,58,99,0.3)",
         fontFamily: FONT,
         color: NAVY,
         opacity: Math.min(p, out),
@@ -101,7 +101,7 @@ export const Notepad: React.FC<{ cue: CueOf<"points">; rel: Rel }> = ({
                 flex: "0 0 48px",
                 height: 48,
                 borderRadius: 10,
-                border: `5px solid ${said ? NAVY : "rgba(11,31,61,0.25)"}`,
+                border: `5px solid ${said ? NAVY : "rgba(0,58,99,0.25)"}`,
                 boxSizing: "border-box",
               }}
             >

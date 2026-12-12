@@ -46,7 +46,7 @@ export const FrequencyBars: React.FC<{
         height: BAR_HEIGHT,
         padding: "20px 28px",
         borderRadius: 20,
-        backgroundColor: "rgba(11, 31, 61, 0.85)",
+        backgroundColor: "rgba(0, 58, 99, 0.85)",
       }}
     >
       {playAudio ? <Audio src={audioSrc} /> : null}

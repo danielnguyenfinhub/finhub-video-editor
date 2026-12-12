@@ -8,7 +8,7 @@ import type React from "react";
 import { AbsoluteFill, Solid, interpolate, useCurrentFrame } from "remotion";
 import { NoiseField } from "../../elements/NoiseField";
 
-// Two light tints of brand.accent (#F5A524), mixed toward white so the bands
+// Two light tints of brand.accent (#D97706), mixed toward white so the bands
 // stay pale on the cream instead of reading as an orange wash.
 const TINT_LIGHT = "#FBE3B8";
 const TINT_MED = "#F6D28C";

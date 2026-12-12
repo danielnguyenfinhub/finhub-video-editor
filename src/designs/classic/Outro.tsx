@@ -115,7 +115,7 @@ export const Outro: React.FC<{ question: string }> = ({ question }) => {
           style={{
             opacity: e,
             transform: `translateY(${interpolate(e, [0, 1], [60, 0])}px)`,
-            boxShadow: "0 10px 30px rgba(11,31,61,0.15)",
+            boxShadow: "0 10px 30px rgba(0,58,99,0.15)",
             borderRadius: 20,
           }}
         >

@@ -39,7 +39,7 @@ export const ProgressTrack: React.FC<{
       style={{
         height: 14,
         borderRadius: 999,
-        background: "rgba(11,31,61,0.12)",
+        background: "rgba(0,58,99,0.12)",
         overflow: "hidden",
       }}
     >
@@ -166,7 +166,7 @@ const Polaroid: React.FC<{ mention: FrameMention }> = ({ mention }) => {
         background: "#fff",
         padding: "10px 10px 26px",
         borderRadius: 4,
-        boxShadow: "0 12px 24px rgba(11,31,61,0.3)",
+        boxShadow: "0 12px 24px rgba(0,58,99,0.3)",
         transform: `rotate(-4deg) translateY(${interpolate(drop, [0, 1], [-140, 0])}px) scale(${interpolate(drop, [0, 1], [0.7, 1])})`,
       }}
     >
@@ -221,7 +221,7 @@ const StepCard: React.FC<{
         borderRadius: 14,
         padding: "14px 20px",
         opacity,
-        boxShadow: "0 10px 24px rgba(11,31,61,0.18)",
+        boxShadow: "0 10px 24px rgba(0,58,99,0.18)",
         border:
           state === "current"
             ? `3px solid ${brand.accent}`
@@ -294,7 +294,7 @@ export const LooseFigureCard: React.FC<{ figure: Figure }> = ({ figure }) => (
       background: "#fff",
       borderRadius: 14,
       padding: "14px 20px",
-      boxShadow: "0 10px 24px rgba(11,31,61,0.18)",
+      boxShadow: "0 10px 24px rgba(0,58,99,0.18)",
       border: `3px solid ${brand.accent}`,
     }}
   >
@@ -311,7 +311,7 @@ export const LoosePolaroidCard: React.FC<{ mention: FrameMention }> = ({
       background: "#fff",
       borderRadius: 14,
       padding: 20,
-      boxShadow: "0 10px 24px rgba(11,31,61,0.18)",
+      boxShadow: "0 10px 24px rgba(0,58,99,0.18)",
       display: "flex",
       justifyContent: "flex-end",
     }}

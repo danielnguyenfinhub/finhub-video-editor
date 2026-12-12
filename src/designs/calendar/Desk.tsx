@@ -41,20 +41,20 @@ export const DeskBackdrop: React.FC = () => {
     <AbsoluteFill
       style={{
         background: `radial-gradient(ellipse 1100px 900px at ${x}% 30%, rgba(255,185,56,0.14), transparent 70%),
-          linear-gradient(180deg, rgba(0,100,168,0.05), rgba(11,31,61,0.08)), ${PAPER}`,
+          linear-gradient(180deg, rgba(0,100,168,0.05), rgba(0,58,99,0.08)), ${PAPER}`,
       }}
     >
       <AbsoluteFill
         style={{
           backgroundImage:
-            "radial-gradient(rgba(11,31,61,0.10) 1.4px, transparent 2px)",
+            "radial-gradient(rgba(0,58,99,0.10) 1.4px, transparent 2px)",
           backgroundSize: "36px 36px",
         }}
       />
       <AbsoluteFill
         style={{
           background:
-            "radial-gradient(ellipse at center, transparent 60%, rgba(11,31,61,0.12) 100%)",
+            "radial-gradient(ellipse at center, transparent 60%, rgba(0,58,99,0.12) 100%)",
         }}
       />
     </AbsoluteFill>
@@ -168,7 +168,7 @@ export const CalendarShell: React.FC<{
           height: CAL.bottom - PAGE_TOP + k * 6,
           background: PAPER,
           borderRadius: "0 0 14px 14px",
-          boxShadow: "0 2px 3px rgba(11,31,61,0.18)",
+          boxShadow: "0 2px 3px rgba(0,58,99,0.18)",
         }}
       />
     ))}
@@ -181,7 +181,7 @@ export const CalendarShell: React.FC<{
         height: CAL.bottom - PAGE_TOP,
         background: PAPER,
         borderRadius: "0 0 14px 14px",
-        boxShadow: "0 30px 60px rgba(11,31,61,0.22)",
+        boxShadow: "0 30px 60px rgba(0,58,99,0.22)",
       }}
     />
     {header}
@@ -253,7 +253,7 @@ export const tearStyle = (p: number): React.CSSProperties => ({
   transformOrigin: "50% 0%",
   transform: `translateY(${-60 * p}px) rotateX(${100 * p}deg) rotateZ(${-7 * p}deg)`,
   opacity: interpolate(p, [0.7, 1], [1, 0], clamp),
-  boxShadow: `0 ${30 * p}px ${60 * p}px rgba(11,31,61,${0.35 * p})`,
+  boxShadow: `0 ${30 * p}px ${60 * p}px rgba(0,58,99,${0.35 * p})`,
   clipPath:
     p > 0
       ? `polygon(0 10px, ${Array.from({ length: 23 }, (_, i) => `${(i + 1) * (100 / 24)}% ${i % 2 ? 10 : 2}px`).join(", ")}, 100% 10px, 100% 100%, 0 100%)`
@@ -267,7 +267,7 @@ export const LiftShadow: React.FC<{ p: number }> = ({ p }) => (
       position: "absolute",
       inset: 0,
       borderRadius: "0 0 14px 14px",
-      background: `linear-gradient(180deg, rgba(11,31,61,${0.35 * Math.sin(Math.PI * p)}), transparent 70%)`,
+      background: `linear-gradient(180deg, rgba(0,58,99,${0.35 * Math.sin(Math.PI * p)}), transparent 70%)`,
       pointerEvents: "none",
     }}
   />
@@ -361,7 +361,7 @@ export const StickyNote: React.FC<{
         padding: "22px 18px 26px",
         background: `linear-gradient(160deg, ${GOLD} 0%, ${GOLD} 80%, rgba(245,165,36,1) 100%)`,
         clipPath: "polygon(0 0, 100% 0, 100% 88%, 88% 100%, 0 100%)",
-        boxShadow: "0 18px 30px rgba(11,31,61,0.28)",
+        boxShadow: "0 18px 30px rgba(0,58,99,0.28)",
         fontFamily: FONT,
         color: NAVY,
         textAlign: "center",

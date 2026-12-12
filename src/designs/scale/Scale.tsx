@@ -77,7 +77,7 @@ export const ScaleRoom: React.FC<{ t: number }> = ({ t }) => (
         bottom: 0,
         background: `repeating-linear-gradient(112deg, rgba(255,255,255,0.028) 0 2px, transparent 2px 86px),
           repeating-linear-gradient(64deg, rgba(255,255,255,0.02) 0 1px, transparent 1px 140px),
-          linear-gradient(180deg, rgba(201,211,230,0.13) 0%, rgba(11,31,61,0.9) 16%, rgba(6,19,42,0.97) 100%)`,
+          linear-gradient(180deg, rgba(201,211,230,0.13) 0%, rgba(0,58,99,0.9) 16%, rgba(6,19,42,0.97) 100%)`,
         borderTop: "2px solid rgba(255,185,56,0.35)",
       }}
     />

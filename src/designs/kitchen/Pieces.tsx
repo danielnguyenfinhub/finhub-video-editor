@@ -18,7 +18,7 @@ import { FONT } from "../../mortgage/style";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const WARM_GREY = "#8C8271";
-const PALE_NAVY = "rgba(11,31,61,0.16)";
+const PALE_NAVY = "rgba(0,58,99,0.16)";
 
 // A single tilted polaroid across the top-left of SAFE, laid out as one row
 // (the number, then its label beside it) so the whole card sits in the band

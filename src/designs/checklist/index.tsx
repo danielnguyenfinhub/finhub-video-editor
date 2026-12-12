@@ -132,7 +132,7 @@ const Cover: React.FC<CoverProps> = ({ src, coverFrame, title }) => {
           padding: "14px 22px",
           borderRadius: 22,
           background: "#fff",
-          boxShadow: "0 10px 30px rgba(11,31,61,0.2)",
+          boxShadow: "0 10px 30px rgba(0,58,99,0.2)",
         }}
       >
         <Img src={LOGO} style={{ height: LOGO_HEIGHT, display: "block" }} />

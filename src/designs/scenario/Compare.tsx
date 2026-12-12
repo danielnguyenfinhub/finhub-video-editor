@@ -102,7 +102,7 @@ const Card: React.FC<{
         minHeight: COL_HEIGHT,
         padding: "20px 22px",
         borderRadius: 22,
-        background: "rgba(11,31,61,0.85)",
+        background: "rgba(0,58,99,0.85)",
         border: `3px solid ${brand.accent}`,
         fontFamily: FONT,
         color: "#fff",

@@ -94,7 +94,7 @@ export const NewsHeadlineHighlight: React.FC<Props> = ({ outlet, section, headli
             padding: "64px 80px",
             background: "#ffffff",
             borderRadius: 12,
-            boxShadow: "0 30px 80px rgba(11, 31, 61, 0.18)",
+            boxShadow: "0 30px 80px rgba(0, 58, 99, 0.18)",
             fontFamily: brand.font,
             color: brand.textOnCard,
             transform: `scale(${scale}) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`,

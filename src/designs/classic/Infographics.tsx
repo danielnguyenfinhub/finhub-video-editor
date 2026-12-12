@@ -135,7 +135,7 @@ export const Panel: React.FC<{
           padding: "34px 36px",
           borderRadius: 34,
           background:
-            "linear-gradient(160deg, rgba(0,100,168,0.96), rgba(11,31,61,0.96))",
+            "linear-gradient(160deg, rgba(0,100,168,0.96), rgba(0,58,99,0.96))",
           border: `3px solid ${brand.accent}`,
           boxShadow: moving ? "none" : "0 30px 80px rgba(0,0,0,0.5)",
           fontFamily: FONT,
@@ -358,7 +358,7 @@ export const Compare: React.FC<{ cue: CueOf<"compare">; rel: Rel }> = ({
             height: 96,
             borderRadius: "50%",
             background: brand.accent,
-            color: brand.primary,
+            color: brand.navy,
             fontSize: 42,
             fontWeight: 900,
             display: "flex",
@@ -516,7 +516,7 @@ const Stamp: React.FC<{ at: number; text: string; color: string }> = ({
         fontWeight: 900,
         transform: `rotate(-10deg) scale(${interpolate(p, [0, 1], [2.4, 1])})`,
         opacity: p,
-        background: "rgba(11,31,61,0.85)",
+        background: "rgba(0,58,99,0.85)",
       }}
     >
       {text}

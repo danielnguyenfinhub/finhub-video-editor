@@ -105,7 +105,7 @@ const TabCard: React.FC<{ children: React.ReactNode; accent?: string }> = ({
         borderRadius: 14,
         background: PAPER,
         borderLeft: `10px solid ${accent}`,
-        boxShadow: "0 12px 26px rgba(11,31,61,0.18)",
+        boxShadow: "0 12px 26px rgba(0,58,99,0.18)",
         fontFamily: FONT,
         opacity: p,
         transform: `translateY(${interpolate(p, [0, 1], [-30, 0])}px) rotate(-1deg)`,

@@ -22,7 +22,7 @@ import { ARTEFACT } from "./Artefact";
 // Desaturated navy backdrop behind Daniel's cut-out (Talk, backdrop="none").
 export const Backdrop: React.FC = () => (
   <AbsoluteFill
-    style={{ background: "linear-gradient(160deg, #14304F 0%, #0B1F3D 100%)" }}
+    style={{ background: "linear-gradient(160deg, #14304F 0%, #003A63 100%)" }}
   />
 );
 

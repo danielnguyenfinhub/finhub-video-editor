@@ -26,7 +26,7 @@ export const SocialHandle: React.FC<{ platform: keyof typeof PLATFORMS; handle: 
         borderRadius: 999,
         padding: "14px 34px 14px 18px",
         border: `4px solid ${color}`,
-        boxShadow: "0 18px 36px rgba(11,31,61,0.35)",
+        boxShadow: "0 18px 36px rgba(0,58,99,0.35)",
         fontFamily: FONT,
         opacity: p,
         transform: `translateY(${interpolate(p, [0, 1], [140, 0])}px)`,
@@ -35,7 +35,7 @@ export const SocialHandle: React.FC<{ platform: keyof typeof PLATFORMS; handle: 
       <Img src={LOGO} style={{ height: 64 }} />
       <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.25 }}>
         <span style={{ color, fontSize: 26, fontWeight: 800, letterSpacing: 2 }}>{name.toUpperCase()}</span>
-        <span style={{ color: "#0B1F3D", fontSize: 40, fontWeight: 900 }}>{handle}</span>
+        <span style={{ color: "#003A63", fontSize: 40, fontWeight: 900 }}>{handle}</span>
       </div>
     </div>
   );

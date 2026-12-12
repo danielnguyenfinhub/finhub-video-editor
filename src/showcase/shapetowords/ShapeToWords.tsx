@@ -185,7 +185,7 @@ export const ShapeToWords: React.FC<z.infer<typeof shapeToWordsSchema>> = ({ tex
           padding: "14px 18px",
           background: brand.card,
           borderRadius: 20,
-          boxShadow: "0 10px 30px rgba(11,31,61,0.18)",
+          boxShadow: "0 10px 30px rgba(0,58,99,0.18)",
           transform: `rotate(${360 * spin}deg)`,
         }}
       >

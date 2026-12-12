@@ -86,7 +86,7 @@ const Verdict: React.FC<{ cue: CueOf<"verdict"> }> = ({ cue }) => {
           cx={150}
           cy={150}
           r={130}
-          fill="rgba(11,31,61,0.9)"
+          fill="rgba(0,58,99,0.9)"
           stroke={color}
           strokeWidth={14}
         />

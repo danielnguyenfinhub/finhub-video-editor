@@ -15,7 +15,7 @@ export const SeriesBackdrop: React.FC = () => {
   return (
     <AbsoluteFill
       style={{
-        background: "linear-gradient(170deg, #123A66 0%, #0B1F3D 100%)",
+        background: "linear-gradient(170deg, #123A66 0%, #003A63 100%)",
       }}
     >
       <svg

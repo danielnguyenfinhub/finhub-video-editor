@@ -80,7 +80,7 @@ const CaptionPage: React.FC<{ page: TikTokPage; keywords: string[] }> = ({
           background: "rgba(247, 242, 231, 0.92)",
           padding: "10px 28px",
           borderRadius: 8,
-          boxShadow: "0 8px 24px rgba(11, 31, 61, 0.18)",
+          boxShadow: "0 8px 24px rgba(0, 58, 99, 0.18)",
           opacity: p,
           transform: `translateY(${interpolate(p, [0, 1], [20, 0])}px)`,
         }}

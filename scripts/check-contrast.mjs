@@ -144,7 +144,7 @@ export const over = (hex, alpha, bg) =>
 export const fillProblems = (code, tokens) => {
   const local = fileTokens(code, tokens);
   const all = { ...tokens, ...local };
-  const backs = ["#ffffff", tokens.background ?? "#0b1f3d"];
+  const backs = ["#ffffff", tokens.background ?? "#003a63"];
   return code.split("\n").flatMap((text, i) => {
     if (/contrast-exempt:/.test(text)) return [];
     const fill = propertyValue(text, "backgroundColor") ?? propertyValue(text, "background");

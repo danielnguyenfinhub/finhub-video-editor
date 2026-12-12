@@ -70,7 +70,7 @@ export const LineGraph: React.FC<{
         width: W,
         padding: "32px 0 16px",
         borderRadius: 28,
-        backgroundColor: "rgba(11, 31, 61, 0.92)",
+        backgroundColor: "rgba(0, 58, 99, 0.92)",
         boxShadow: "0 20px 50px rgba(0, 0, 0, 0.45)",
         fontFamily: FONT,
       }}

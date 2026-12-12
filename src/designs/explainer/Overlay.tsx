@@ -258,7 +258,7 @@ const ChapterTab: React.FC<{ index: number; title: string }> = ({
           padding: "18px 34px",
           fontFamily: FONT,
           color: INK,
-          boxShadow: "0 10px 26px rgba(11,31,61,0.22)",
+          boxShadow: "0 10px 26px rgba(0,58,99,0.22)",
           transform: `translateX(${interpolate(inP, [0, 1], [-900, 0]) - outP * 900}px) rotate(-1.5deg)`,
         }}
       >

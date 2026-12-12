@@ -34,7 +34,7 @@ export const ChangeCard: React.FC<{
       style={{
         padding: "32px 40px 36px",
         borderRadius: 28,
-        backgroundColor: "rgba(11, 31, 61, 0.92)",
+        backgroundColor: "rgba(0, 58, 99, 0.92)",
         boxShadow: "0 20px 50px rgba(0, 0, 0, 0.45)",
         border: `3px solid ${brand.accent}`,
         fontFamily: FONT,

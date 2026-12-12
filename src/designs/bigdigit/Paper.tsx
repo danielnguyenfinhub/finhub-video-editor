@@ -22,8 +22,8 @@ export const PAPER = brand.card;
 export const INK = brand.background;
 export const ACCENT = brand.primary;
 export const SLATE = brand.slate;
-export const HAIR = "rgba(11,31,61,0.16)";
-export const GHOST = "rgba(11,31,61,0.07)";
+export const HAIR = "rgba(0,58,99,0.16)";
+export const GHOST = "rgba(0,58,99,0.07)";
 
 // The grid (all y in frame px). Header: brand/chapter kicker top-left, the
 // logo tile's place top-right; the stage between two rules; captions and the

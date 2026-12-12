@@ -74,7 +74,7 @@ const Slide: React.FC<{
         padding: PAD,
         borderRadius: 26,
         background:
-          "linear-gradient(160deg, rgba(0,100,168,0.97), rgba(11,31,61,0.97))",
+          "linear-gradient(160deg, rgba(0,100,168,0.97), rgba(0,58,99,0.97))",
         border: `${BORDER}px solid ${brand.accent}`,
         boxShadow: "0 20px 50px rgba(0,0,0,0.35)",
         fontFamily: FONT,
@@ -179,7 +179,7 @@ const Verdict: React.FC<{ cue: CueOf<"verdict"> }> = ({ cue }) => {
       style={{
         padding: "14px 22px",
         border: `${BORDER}px solid ${color}`,
-        background: "rgba(11,31,61,0.97)",
+        background: "rgba(0,58,99,0.97)",
         display: "flex",
         alignItems: "center",
         gap: 20,
@@ -331,7 +331,7 @@ const Compare: React.FC<{ cue: CueOf<"compare">; rel: Rel }> = ({
               height: 64,
               borderRadius: "50%",
               background: brand.accent,
-              color: brand.primary,
+              color: brand.navy,
               fontSize: 28,
               fontWeight: 900,
               display: "flex",

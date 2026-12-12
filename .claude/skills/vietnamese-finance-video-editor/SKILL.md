@@ -61,8 +61,8 @@ References (read the one you need, when you need it):
 > VI) is the last 5 seconds of every video, unchanged. Extend the core only for a
 > reusable need, and prove it with a regression render of a previous video.
 
-> ⚑ IRON RULE: Colours come only from `src/brand/theme.ts` tokens (navy #0B1F3D, blue
-> #0064A8, amber #F5A524, highlight #FFB938; good/bad only to mean good/bad). Tints and
+> ⚑ IRON RULE: Colours come only from `src/brand/theme.ts` tokens (navy #003A63, blue
+> #0064A9, amber #D97706, highlight #FFB938, gold #D4A847; good/bad only to mean good/bad). Tints and
 > gradients of those tokens are fine; a new hue is not. Every font must render every
 > Vietnamese diacritic (Be Vietnam Pro is the default). The logo always sits on white.
 

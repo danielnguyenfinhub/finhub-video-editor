@@ -129,7 +129,7 @@ const StatCardView: React.FC<{ big: string; label: string }> = ({
         padding: "34px 40px 40px",
         borderRadius: 32,
         background:
-          "linear-gradient(135deg, rgba(0,100,168,0.95), rgba(11,31,61,0.95))",
+          "linear-gradient(135deg, rgba(0,100,168,0.95), rgba(0,58,99,0.95))",
         border: `3px solid ${brand.accent}`,
         boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
         fontFamily: FONT,
@@ -213,7 +213,7 @@ const ChapterBanner: React.FC<{ index: number; title: string }> = ({
       <div
         style={{
           background: brand.accent,
-          color: brand.primary,
+          color: brand.navy,
           fontSize: 34,
           fontWeight: 900,
           padding: "8px 28px 8px 60px",
