@@ -6,6 +6,8 @@ It is built on [Remotion](https://www.remotion.dev) (videos written as React cod
 
 ---
 
+Please do not commit recordings, voice files or client details to this repo.
+
 ## The short version
 
 1. **Record** your video (phone is fine, vertical, face in the middle) and copy it into the **`1 - PUT FOOTAGE HERE`** folder.
